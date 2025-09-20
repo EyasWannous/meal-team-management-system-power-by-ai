@@ -1,0 +1,97 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.1.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.0.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.0.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.0.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.0.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.0.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.0.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.0.2",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "MEALTeam.Application": {
+      "path": "src/MEALTeam.Application/MEALTeam.Application.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.Application.Tests": {
+      "path": "test/MEALTeam.Application.Tests/MEALTeam.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "MEALTeam.Domain.Shared": {
+      "path": "src/MEALTeam.Domain.Shared/MEALTeam.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.Application.Contracts": {
+      "path": "src/MEALTeam.Application.Contracts/MEALTeam.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.HttpApi": {
+      "path": "src/MEALTeam.HttpApi/MEALTeam.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.HttpApi.Client": {
+      "path": "src/MEALTeam.HttpApi.Client/MEALTeam.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.EntityFrameworkCore.Tests": {
+      "path": "test/MEALTeam.EntityFrameworkCore.Tests/MEALTeam.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "MEALTeam.EntityFrameworkCore": {
+      "path": "src/MEALTeam.EntityFrameworkCore/MEALTeam.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.TestBase": {
+      "path": "test/MEALTeam.TestBase/MEALTeam.TestBase.abppkg",
+      "folder": "test"
+    },
+    "MEALTeam.Domain.Tests": {
+      "path": "test/MEALTeam.Domain.Tests/MEALTeam.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "MEALTeam.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/MEALTeam.HttpApi.Client.ConsoleTestApp/MEALTeam.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "MEALTeam.DbMigrator": {
+      "path": "src/MEALTeam.DbMigrator/MEALTeam.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "MEALTeam.Domain": {
+      "path": "src/MEALTeam.Domain/MEALTeam.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MEALTeam",
+    "\\MEALTeam\\src",
+    "\\MEALTeam\\src\\MEALTeam.Application",
+    "\\MEALTeam\\src\\MEALTeam.HttpApi.Host"
+  ],
+  "SelectedNode": "\\MEALTeam\\src\\MEALTeam.HttpApi.Host\\MEALTeamHttpApiHostModule.cs",
+  "PreviewInSolutionExplorer": false
+}

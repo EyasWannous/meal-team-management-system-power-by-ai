@@ -1,0 +1,13 @@
+{
+  "applications": {
+    "MEALTeam.HttpApi.Host": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:7012/swagger",
+      "path": "../../../src/MEALTeam.HttpApi.Host/MEALTeam.HttpApi.Host.csproj",
+      "kubernetesService": ".*-api$",
+      "execution": {
+        "order": 2
+      }
+    }
+  }
+}

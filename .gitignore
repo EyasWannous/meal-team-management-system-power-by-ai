@@ -1,0 +1,6 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/MEALTeam/src/MEALTeam.HttpApi.Host/wwwroot/exports
+/MEALTeam/src/MEALTeam.HttpApi.Host/mealteam-425f1-firebase-adminsdk-fbsvc-a79a79bcdc.json
